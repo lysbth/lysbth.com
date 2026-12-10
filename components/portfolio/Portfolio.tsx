@@ -803,7 +803,7 @@ export class Portfolio extends Component<any, any> {
               <path d={"M2 2L14 14M14 2L2 14"} stroke={"currentColor"} strokeWidth={"1.5"} />
             </svg>
           </button>
-          <div ref={v.overlayRef} onClick={v.overlayClick} style={{ position: "fixed", top: "0", left: "0", right: "0", bottom: "0", zIndex: "20", background: "transparent", overflowY: "auto", overscrollBehavior: "contain", padding: `${v.sheetPad}px ${v.sheetPad}px ${v.sheetPad}px ${v.sheetPadL}px` }}>
+          <div ref={v.overlayRef} onClick={v.overlayClick} style={{ position: "fixed", top: "0", left: "0", right: "0", bottom: "0", zIndex: "20", background: "transparent", overflowY: "auto", overscrollBehavior: "contain", padding: `${v.sheetPad}px ${v.sheetPad}px 0px ${v.sheetPadL}px` }}>
             <div style={{ maxWidth: "1240px", margin: "0 auto", marginLeft: v.winML, width: v.winW, display: "flex", flexDirection: "column", gap: `${v.winGap}px`, transform: `translateY(${v.winShift}px)`, clipPath: v.winClip, transition: v.winTrans, willChange: "transform" }}>
               {v.hasPageA ? (<>
                 <div style={{ background: "#7A9DEB", display: "flex", flexDirection: "column", alignItems: "stretch", order: v.ordA }}>
