@@ -416,7 +416,7 @@ export class Portfolio extends Component<any, any> {
       hasPage4: openKey === 'exact',
       ordA: open !== null ? (4 - open) % 4 : 0, ordB: open !== null ? (4 - open) % 4 : 0, ord1: open !== null ? (5 - open) % 4 : 0, ord2: open !== null ? (6 - open) % 4 : 0, ord3: open !== null ? (7 - open) % 4 : 0,
       winGap: 0,
-      noPage: open !== null && open > 3,
+      noPage: false,
       showSideNav: !mobile,
       showBottomNav: mobile && open === null,
       vw,
@@ -831,57 +831,6 @@ export class Portfolio extends Component<any, any> {
                 </div>
               </>) : null}
             </div>
-            {v.noPage ? (<>
-              <article style={{ maxWidth: "1240px", margin: "0 auto", minHeight: "100%", background: v.cur.bg, color: v.cur.fg, padding: "clamp(24px, 4vw, 56px)", boxSizing: "border-box" }}>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "16px" }}>
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 40px", fontFamily: "'Cutive Mono', 'Courier New', monospace", fontSize: "13px", fontWeight: "700" }}>
-                    <span style={{ position: "relative", padding: "4px 8px" }}>
-                      {"Case "}{v.cur.nr}
-                      <svg aria-hidden={"true"} viewBox={"0 0 120 40"} preserveAspectRatio={"none"} style={{ position: "absolute", left: "-10px", top: "-8px", width: "calc(100% + 20px)", height: "calc(100% + 16px)", overflow: "visible" }}>
-                        <path d={"M8 22 C 6 8, 60 2, 108 9 C 122 12, 118 32, 70 35 C 30 38, 2 32, 10 18 C 14 12, 40 6, 64 6"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.4"} strokeLinecap={"round"} />
-                      </svg>
-                    </span>
-                    <span style={{ padding: "4px 0" }}>
-                      {v.cur.client}
-                    </span>
-                    <span style={{ padding: "4px 0" }}>
-                      {v.cur.year}
-                    </span>
-                  </div>
-                  <button type={"button"} aria-label={"Case sluiten"} onClick={v.close} style={{ flex: "none", width: "44px", height: "44px", border: "1px solid currentColor", borderRadius: "50%", background: "transparent", color: "inherit", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                    <svg aria-hidden={"true"} width={"16"} height={"16"} viewBox={"0 0 16 16"}>
-                      <path d={"M2 2L14 14M14 2L2 14"} stroke={"currentColor"} strokeWidth={"1.5"} />
-                    </svg>
-                  </button>
-                </div>
-                <h2 style={{ margin: "64px 0 0", fontSize: "clamp(44px, 7vw, 104px)", fontWeight: "700", letterSpacing: "-0.045em", lineHeight: "0.92" }}>
-                  {v.cur.name}
-                </h2>
-                <p style={{ margin: "28px 0 0", maxWidth: "760px", fontSize: "clamp(20px, 2vw, 26px)", lineHeight: "1.3", fontWeight: "400" }}>
-                  {v.cur.intro}
-                </p>
-                <div style={{ marginTop: "48px", aspectRatio: "16 / 9", background: "rgba(255,255,255,0.18)", outline: "1px dashed currentColor", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "'Cutive Mono', 'Courier New', monospace", fontSize: "13px" }}>
-                  {"[ beeld: "}{v.cur.name}{" ]"}
-                </div>
-                <div style={{ marginTop: "32px", display: "flex", flexWrap: "wrap", gap: "12px 40px", padding: "16px 0", borderTop: "1px solid currentColor", borderBottom: "1px solid currentColor", fontFamily: "'Cutive Mono', 'Courier New', monospace", fontSize: "13px" }}>
-                  <span>
-                    {"Diensten: "}{v.cur.services}
-                  </span>
-                </div>
-                <div style={{ marginTop: "48px", paddingBottom: "80px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "40px" }}>
-                  {(v.cur.parts || []).map((pt, _i5) => (<Fragment key={_i5}>
-                    <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                      <h3 style={{ margin: "0", fontSize: "24px", fontWeight: "700", letterSpacing: "-0.02em" }}>
-                        {pt.label}
-                      </h3>
-                      <p style={{ margin: "0", fontSize: "17px", lineHeight: "1.5" }}>
-                        {pt.text}
-                      </p>
-                    </div>
-                  </Fragment>))}
-                </div>
-              </article>
-            </>) : null}
           </div>
         </>) : null}
       </div>
