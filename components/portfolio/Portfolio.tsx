@@ -16,7 +16,7 @@ export class Portfolio extends Component<any, any> {
   componentDidMount() {
     this.tick = () => {
       this.raf = null;
-      const vw = window.innerWidth, vh = window.innerHeight;
+      const vw = window.innerWidth, vh = this.stableVh(vw);
       let p = 0;
       if (this.hero) {
         const r = this.hero.getBoundingClientRect();
@@ -42,6 +42,20 @@ export class Portfolio extends Component<any, any> {
     this.tick();
     document.documentElement.classList.add('dc-ready');
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { this.fitVw = 0; this.onScroll(); });
+  }
+  stableVh(vw) {
+    // On touch screens the browser bar slides in and out while scrolling, which changes innerHeight.
+    // Re-measure only when the width changes (rotation), so the layout does not shift during a scroll.
+    // We use the tallest height (browser bar hidden), so no empty strip appears when the bar slides away.
+    const h = window.innerHeight;
+    const touch = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+    if (!touch) return h;
+    if (!this.vh0 || this.vw0 !== vw) {
+      let lvh = 0;
+      try { const d = document.createElement('div'); d.style.cssText = 'position:fixed;top:0;left:0;width:0;height:100lvh;visibility:hidden;pointer-events:none'; document.body.appendChild(d); lvh = d.offsetHeight; d.remove(); } catch (e) {}
+      this.vw0 = vw; this.vh0 = Math.max(h, lvh || 0);
+    }
+    return this.vh0;
   }
   componentWillUnmount() {
     window.removeEventListener('scroll', this.onScroll, { capture: true });
@@ -201,11 +215,13 @@ export class Portfolio extends Component<any, any> {
     const x = win.querySelector('[aria-label="Case sluiten"]');
     if (!x) return;
     const r = x.getBoundingClientRect();
+    // where the cross sits with the case scrolled to the top (the visitor may already have scrolled)
+    const top0 = r.top + ((this.overlayEl && this.overlayEl.scrollTop) || 0);
     const vw = document.documentElement.clientWidth || window.innerWidth;
     let ink = '#141414', e = x;
     while (e && e !== win.parentElement) { const c = getComputedStyle(e).backgroundColor; if (c && c !== 'transparent' && !/rgba\(.*,\s*0\)$/.test(c)) { ink = c; break; } e = e.parentElement; }
     // duotone-difference: op de casekleur wordt het kruisje zwart, op zwart krijgt het de casekleur
-    Object.assign(f.style, { top: r.top + 'px', left: 'auto', right: (vw - r.right) + 'px', width: r.width + 'px', height: r.height + 'px', background: 'transparent', color: ink, mixBlendMode: 'difference' });
+    Object.assign(f.style, { top: top0 + 'px', left: 'auto', right: (vw - r.right) + 'px', width: r.width + 'px', height: r.height + 'px', background: 'transparent', color: ink, mixBlendMode: 'difference' });
     f.classList.add('on');
     x.style.visibility = 'hidden'; this.fabSrc = x;
   }
