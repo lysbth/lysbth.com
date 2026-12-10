@@ -1,18 +1,9 @@
-import { Home } from '@/components/home';
+import { Portfolio } from '@/components/portfolio/Portfolio';
 
 export default function Page() {
   return (
-    <Home
-      domain="LysbTh.com"
-      message={
-        <>
-          Portfolio coming soon.
-          <br />
-          open for job opportunities
-        </>
-      }
-      email="hello@lysbth.com"
-      tagline="Graphic design · Rotterdam"
-    />
+    <div className="portfolio-root">
+      <Portfolio />
+    </div>
   );
 }
