@@ -311,7 +311,7 @@ export class CaseScheldestromen extends Component<any, any> {
               </div>
             </div>
           </div>
-          <div className={"obj-grid"}>
+          <div className={"obj-grid"} style={{ gap: "5px" }}>
             {(v.faal || []).map((f, _i0) => (<Fragment key={_i0}>
               <div style={{ position: "relative" }}>
                 <img ref={f.im} src={f.src} alt={f.alt} style={{ width: "100%", height: "auto", display: "block" }} />

@@ -211,14 +211,6 @@ export class CaseNoordwaard extends Component<any, any> {
                 {"Freelance"}
               </span>
             </div>
-            <div className={"p-fact f-foto"}>
-              <span style={{ fontSize: "14px", lineHeight: "25px" }}>
-                {"Fotografie"}
-              </span>
-              <span style={{ fontSize: "20px", lineHeight: "1.25" }}>
-                {"Eigen fotografie"}
-              </span>
-            </div>
           </div>
         </section>
         <section className={"inset obj"}>
