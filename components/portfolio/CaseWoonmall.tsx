@@ -5,7 +5,7 @@
 import { Component, Fragment } from 'react';
 
 
-const css = "\n@keyframes x-in{from{transform:rotate(-45deg)}to{transform:rotate(0deg)}}\n.x-ic{animation:x-in 1.1s cubic-bezier(.22,1,.36,1) backwards;transition:transform .6s cubic-bezier(.22,1,.36,1)}\na[aria-label=\"Case sluiten\"]:hover .x-ic{transform:rotate(90deg)}\n\nbody{margin:0;background:#0E0E0E}\na{color:inherit}a:hover{opacity:.75}\n.inset{margin:0 clamp(12px,1.5vw,20px) clamp(12px,1.5vw,20px)}\n.o-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;padding-left:clamp(12px,1.5vw,20px);padding-right:clamp(12px,1.5vw,20px)}\n.o-c1{grid-column:1 / span 4}.o-c5{grid-column:5 / span 4}.o-c9{grid-column:9 / span 3}.o-c12{grid-column:12 / span 1}\n.o-title{grid-column:5 / span 8}\n.o-lead{grid-column:3 / span 6}\n.o-img{grid-column:1 / span 8}.o-info{grid-column:9 / span 4;margin-left:-20px}\n@media (max-width:760px){.o-grid{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:12px}.o-c1{grid-column:1 / span 2}.o-c5{display:none}.o-c9{grid-column:1 / span 3}.o-c12{grid-column:4}.o-title,.o-img,.o-info,.o-lead{grid-column:1 / -1}.o-info{margin-top:24px;margin-left:0}}\n.obj{background:#0E0E0E;color:#FFFFFF;padding:20px;display:flex;flex-direction:column;gap:20px}\n.inset.obj{margin-bottom:clamp(24px,3vw,40px)}\n.obj-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr) minmax(0,8fr);column-gap:20px;font-size:14px;line-height:1.3;padding-bottom:20px}\n.obj-desc{opacity:1}\n.obj-row{display:flex;gap:20px;align-items:flex-start}\n.obj-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}\n.obj-half{width:calc(50% - 10px)}\n@media (max-width:760px){.obj-half{width:100%}}\n@media (max-width:760px){.obj-row{flex-direction:column}.obj-row>div{width:100%}.obj-head{grid-template-columns:auto 1fr;row-gap:6px}.obj-desc{grid-column:1 / -1}.obj-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}\n.h-hero{grid-column:1 / -1;position:relative;aspect-ratio:16 / 9;overflow:hidden;background:#0E0E0E}\n.h-tags{border-bottom:1px solid rgba(255,255,255,0.55);margin:0 clamp(12px,1.5vw,20px);padding-left:0 !important;padding-right:0 !important}\n.t-title{grid-column:1 / span 8}.t-intro{grid-column:9 / span 4;align-self:start}.t-pause{grid-column:3 / span 10}.t-details{grid-column:9 / span 4;align-self:end;display:flex;flex-direction:column;gap:20px}\n@media (max-width:760px){.t-title,.t-intro{grid-column:1 / -1}.h-tags{grid-template-columns:repeat(4,minmax(0,1fr))}}\n.p-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;row-gap:56px}\n.p-left{grid-column:1 / span 8;display:flex;flex-direction:column;gap:72px}\n.p-item{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));column-gap:40px}\n.p-item>span{grid-column:1 / span 2}.p-item>div{grid-column:3 / span 6}\n.p-right{grid-column:10 / span 3;display:flex;flex-direction:column;gap:20px}\n.p-fact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:24px}\n@media (max-width:760px){.p-grid{grid-template-columns:minmax(0,1fr);column-gap:0}.p-left,.p-right{grid-column:1 / -1}.p-item,.p-fact{grid-template-columns:1fr;row-gap:8px}.p-item>span,.p-item>div{grid-column:1 / -1}.t-pause,.t-details{grid-column:1 / -1}.t-details{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:20px}.p-right{order:-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:20px}.p-fact{align-content:start;align-self:start}.f-klant{grid-column:1;grid-row:1}.f-jaar{grid-column:1;grid-row:2}.f-samen{grid-column:1;grid-row:3}.f-bureau{grid-column:1;grid-row:4}.f-foto{grid-column:1;grid-row:5}.f-diensten{grid-column:2;grid-row:1 / span 4}}\n.c-meta{grid-column:9 / span 4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;column-gap:40px;align-items:start;font-size:14px;line-height:1.3}\n@media (max-width:760px){.c-meta{grid-column:1 / -1;column-gap:12px;margin-top:16px}}\n";
+const css = "\n@keyframes x-in{from{transform:rotate(-45deg)}to{transform:rotate(0deg)}}\n.x-ic{animation:x-in 1.1s cubic-bezier(.22,1,.36,1) backwards;transition:transform .6s cubic-bezier(.22,1,.36,1)}\na[aria-label=\"Case sluiten\"]:hover .x-ic{transform:rotate(90deg)}\n\nbody{margin:0;background:#0E0E0E}\na{color:inherit}a:hover{opacity:.75}\n.inset{margin:0 clamp(12px,1.5vw,20px) clamp(12px,1.5vw,20px)}\n.o-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;padding-left:clamp(12px,1.5vw,20px);padding-right:clamp(12px,1.5vw,20px)}\n.o-c1{grid-column:1 / span 4}.o-c5{grid-column:5 / span 4}.o-c9{grid-column:9 / span 3}.o-c12{grid-column:12 / span 1}\n.o-title{grid-column:5 / span 8}\n.o-lead{grid-column:3 / span 6}\n.o-img{grid-column:1 / span 8}.o-info{grid-column:9 / span 4;margin-left:-20px}\n@media (max-width:760px){.o-grid{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:12px}.o-c1{grid-column:1 / span 2}.o-c5{display:none}.o-c9{grid-column:1 / span 3}.o-c12{grid-column:4}.o-title,.o-img,.o-info,.o-lead{grid-column:1 / -1}.o-info{margin-top:24px;margin-left:0}}\n.obj{background:#0E0E0E;color:#FFFFFF;padding:20px;display:flex;flex-direction:column;gap:20px}\n.inset.obj{margin-bottom:clamp(24px,3vw,40px)}\n.obj-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr) minmax(0,8fr);column-gap:20px;font-size:14px;line-height:1.3;padding-bottom:20px}\n.obj-desc{opacity:1}\n.obj-row{display:flex;gap:20px;align-items:flex-start}\n.obj-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}\n.obj-half{width:calc(50% - 10px)}\n.social-row{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}\n@media (max-width:760px){.social-row{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media (max-width:760px){.obj-half{width:100%}}\n@media (max-width:760px){.obj-row{flex-direction:column}.obj-row>div{width:100%}.obj-head{grid-template-columns:auto 1fr;row-gap:6px}.obj-desc{grid-column:1 / -1}.obj-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}\n.h-hero{grid-column:1 / -1;position:relative;aspect-ratio:16 / 9;overflow:hidden;background:#0E0E0E}\n.h-tags{border-bottom:1px solid rgba(255,255,255,0.55);margin:0 clamp(12px,1.5vw,20px);padding-left:0 !important;padding-right:0 !important}\n.t-title{grid-column:1 / span 8}.t-intro{grid-column:9 / span 4;align-self:start}.t-pause{grid-column:3 / span 10}.t-details{grid-column:9 / span 4;align-self:end;display:flex;flex-direction:column;gap:20px}\n@media (max-width:760px){.t-title,.t-intro{grid-column:1 / -1}.h-tags{grid-template-columns:repeat(4,minmax(0,1fr))}}\n.p-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:40px;row-gap:56px}\n.p-left{grid-column:1 / span 8;display:flex;flex-direction:column;gap:72px}\n.p-item{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));column-gap:40px}\n.p-item>span{grid-column:1 / span 2}.p-item>div{grid-column:3 / span 6}\n.p-right{grid-column:10 / span 3;display:flex;flex-direction:column;gap:20px}\n.p-fact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:24px}\n@media (max-width:760px){.p-grid{grid-template-columns:minmax(0,1fr);column-gap:0}.p-left,.p-right{grid-column:1 / -1}.p-item,.p-fact{grid-template-columns:1fr;row-gap:8px}.p-item>span,.p-item>div{grid-column:1 / -1}.t-pause,.t-details{grid-column:1 / -1}.t-details{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:20px}.p-right{order:-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;row-gap:20px}.p-fact{align-content:start;align-self:start}.f-klant{grid-column:1;grid-row:1}.f-jaar{grid-column:1;grid-row:2}.f-samen{grid-column:1;grid-row:3}.f-bureau{grid-column:1;grid-row:4}.f-foto{grid-column:1;grid-row:5}.f-diensten{grid-column:2;grid-row:1 / span 4}}\n.c-meta{grid-column:9 / span 4;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;column-gap:40px;align-items:start;font-size:14px;line-height:1.3}\n@media (max-width:760px){.c-meta{grid-column:1 / -1;column-gap:12px;margin-top:16px}}\n";
 
 export class CaseWoonmall extends Component<any, any> {
 
@@ -84,6 +84,7 @@ export class CaseWoonmall extends Component<any, any> {
     const R = (key) => ({ im: (el) => this.reg(key, 'im', el), cv: (el) => this.reg(key, 'cv', el) });
     return {
       P: { m0: R('m0'), m1: R('m1'), m2: R('m2'), m3: R('m3'), m4: R('m4'), m5: R('m5'), m6: R('m6'), m7: R('m7'), m8: R('m8'), m9: R('m9'), m10: R('m10'), m11: R('m11') },
+      S: [0, 1, 2, 3, 4, 5, 6, 7].map((i) => R('s' + i)),
       closeClick: (ev) => { if (this.props.onClose) { if (ev && ev.preventDefault) ev.preventDefault(); this.props.onClose(); } }
     };
   }
@@ -243,32 +244,44 @@ export class CaseWoonmall extends Component<any, any> {
               {"02"}
             </span>
             <span className={"obj-name"}>
-              {"Posters"}
+              {"Social stills"}
             </span>
             <span className={"obj-desc"}>
-              {"A3-posters per binnenkomer"}
+              {"Een still per binnenkomer, 9:16"}
             </span>
           </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
-            <div className={"obj-row"}>
-              <div style={{ flex: "0.7188 1 0", minWidth: "0" }}>
-                <div style={{ position: "relative", aspectRatio: "1858 / 2585", background: "#3A3A38", overflow: "hidden" }}>
-                  <img ref={v.P.m2.im} src={"/work/767acbbc4afd827198e24b634c8d81bd.jpg"} alt={"Poster Bankhangconcert"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
-                  <canvas ref={v.P.m2.cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
-                </div>
-              </div>
-              <div style={{ flex: "0.7188 1 0", minWidth: "0" }}>
-                <div style={{ position: "relative", aspectRatio: "1858 / 2585", background: "#3A3A38", overflow: "hidden" }}>
-                  <img ref={v.P.m3.im} src={"/work/65157e5c32891291df4920935a9f5dad.jpg"} alt={"Poster Klaar voor een potje fun curling met de spelregels in vijf stappen"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
-                  <canvas ref={v.P.m3.cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
-                </div>
-              </div>
-              <div style={{ flex: "0.7189 1 0", minWidth: "0" }}>
-                <div style={{ position: "relative", aspectRatio: "1752 / 2437", background: "#3A3A38", overflow: "hidden" }}>
-                  <img ref={v.P.m4.im} src={"/work/0056e494d02a6376f74d8c56911bbc9b.jpg"} alt={"Poster Klaar om het ijs op te gaan"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
-                  <canvas ref={v.P.m4.cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
-                </div>
-              </div>
+          <div className={"social-row"}>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[0].im} src={"/work/social-01-ijsbaan.jpg"} alt={"Social still: Je kunt het ijs op! Kom naar de pop-up ijsbaan bij Woonmall"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[0].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
+            </div>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[1].im} src={"/work/social-02-rudolph.jpg"} alt={"Social still: Wij zijn jarig. Bak mee met Rudolph van Veen"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[1].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
+            </div>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[2].im} src={"/work/social-03-bankhangconcert.jpg"} alt={"Social still: Muziek beleef je beter als je lekker zit. Kom naar het Bankhangconcert"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[2].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
+            </div>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[3].im} src={"/work/social-04-wooncurling.jpg"} alt={"Social still: Curling is leuker in stijl. Kom Wooncurlen op onze pop-up ijsbaan"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[3].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
+            </div>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[4].im} src={"/work/social-05-30-jarigen.jpg"} alt={"Social still: Ook 30 jaar dit jaar? Dan trakteren we. Kom je verjaardagscadeau ophalen"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[4].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
+            </div>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[5].im} src={"/work/social-06-groenadvies.jpg"} alt={"Social still: Soms mist binnen een beetje buiten. Krijg groenadvies en een plantje voor thuis"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[5].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
+            </div>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[6].im} src={"/work/social-07-win-30k.jpg"} alt={"Social still: Wie jarig is, trakteert. €30.000,- Stuur je kassabon in en maak kans op vele prijzen"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[6].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
+            </div>
+            <div style={{ position: "relative", aspectRatio: "9 / 16", background: "#3A3A38", overflow: "hidden" }}>
+              <img ref={v.S[7].im} src={"/work/social-30-finale.jpg"} alt={"Social still: Finale weekend. Krijg groenadvies en een plantje voor thuis"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <canvas ref={v.S[7].cv} aria-hidden={"true"} style={{ position: "absolute", top: "0", left: "0", width: "100%", height: "100%", transition: "opacity .25s" }} />
             </div>
           </div>
         </section>
